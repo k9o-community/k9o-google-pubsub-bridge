@@ -1,6 +1,6 @@
 # Google Pub/Sub Event Bridge
 
-The Google Pub/Sub Event Bridge (slug `google-pubsub-bridge`) is an Event Bridge extension that connects Pulse Stream to Google Cloud Pub/Sub. It pulls messages from a customer subscription into Pulse Stream and publishes Pulse Stream events to a topic. The extension is a manifest only: the transport runs in the platform's bridge runtime.
+The Google Pub/Sub Event Bridge (slug `google-pubsub-bridge`) is an Event Bridge extension that connects Pulse Stream to Google Cloud Pub/Sub. It pulls messages from a tenant subscription into Pulse Stream and publishes Pulse Stream events to a topic. The extension is a manifest only: the transport runs in the platform's bridge runtime.
 
 ## Contents
 
@@ -58,8 +58,8 @@ The [usage guide](usage-guide.md) walks through the tasks. The `<org-slug>`, `<p
 **It does**
 
 - Declare one `event_bridge` surface with protocol `pubsub`, direction `both` and JSON serialization.
-- Ingest: bring messages from a customer Pub/Sub subscription into a Pulse Stream stream.
-- Sink: deliver Pulse Stream events to a customer Pub/Sub topic.
+- Ingest: bring messages from a tenant Pub/Sub subscription into a Pulse Stream stream.
+- Sink: deliver Pulse Stream events to a tenant Pub/Sub topic.
 - Declare the two `databridge` grants listed in [Install and configure](#4-install-and-configure), and no others.
 
 **It does not**
